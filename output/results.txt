@@ -1,0 +1,96 @@
+Final metrics
+=============
+Parameters         : 1,077,888
+Vocab size         : 4,307
+Train sequences    : 117,402
+Val sequences      : 13,019
+
+Final train loss   : 3.9959
+Final train top-1  : 0.2651
+Final train top-5  : 0.5040
+Final train ppl    : 54.38
+Final val loss     : 4.4545
+Final val top-1    : 0.2318
+Final val top-5    : 0.4538
+Final val ppl      : 86.02
+Best  val top-1    : 0.2330
+Best  val top-5    : 0.4677
+Best  val ppl      : 84.03
+
+Generated samples
+=================
+
+[1] Seed: "To Sherlock Holmes she is always"
+to sherlock holmes she is always not for her to see her own little. she was not that she had been a very good - day, she was a small one and she has been a gentleman in her room. she is not
+
+[2] Seed: "I had seen little of Holmes lately"
+i had seen little of holmes lately, and i am afraid that you have been in my way. " " but you are now, " said holmes, " that you can see that the lady has been an old friend. i have
+
+[3] Seed: "My dear Holmes"
+my dear holmes, " said he, " because i have no doubt that you were very well to be the strange of us. " " it is a very good - day, " said holmes. " i have
+
+[4] Seed: "The game is afoot"
+the game is afoot in the room. i think that i have no doubt that i have ever been. " " but you have been your address? " " i am not to be a very interesting time. " "
+
+[5] Seed: "You see but you do not observe"
+you see but you do not observe that you can have been so in the morning. " " no, it is a great public, " said holmes. " but you can have the very young man, " said holmes. " oh
+
+[6] Seed: "It is a capital mistake to theorise"
+it is a capital mistake to theorise it. it is very well, and then, i will not be the photograph that you will be the very good. " " but i know that you will be, " said holmes. " i
+
+[7] Seed: "The man with the twisted lip"
+the man with the twisted lip of his eyes, and he was the well, he had been made upon my friend and the last week in the evening. " he had been said. " i have seen an american and the matter
+
+[8] Seed: "I am lost without my Boswell"
+i am lost without my boswell, " i answered, " but i am afraid that you can give you a little, and you can be to see that i can do. my own hat were not to be a very great case
+
+[9] Seed: "The curious incident of the dog in the night-time"
+the curious incident of the dog in the night - time on the left. i am not, i have been of my friend, and my uncle was at the time of my own little. " " and i can do not. " " but the matter
+
+[10] Seed: "Elementary my dear Watson"
+elementary my dear watson, " said he, smiling. " you have a good - bye, you know what i have done it. " " i have told you that you will have a little of the first, i
+
+Step-by-step top-5 (Example 1)
+==============================
+Seed: "To Sherlock Holmes she is always"
+
+Step  1  picked 'not'    top-5: so (0.069), to (0.051), not (0.039), a (0.035), that (0.033)
+Step  2  picked 'for'    top-5: to (0.112), a (0.037), very (0.032), now (0.026), only (0.024)
+Step  3  picked 'her'    top-5: her (0.163), some (0.071), me (0.055), the (0.049), a (0.049)
+Step  4  picked 'to'    top-5: own (0.067), . (0.046), to (0.038), mind (0.026), , (0.016)
+Step  5  picked 'see'    top-5: be (0.089), have (0.062), see (0.059), find (0.041), her (0.038)
+Step  6  picked 'her'    top-5: her (0.444), that (0.124), the (0.042), she (0.032), you (0.021)
+Step  7  picked 'own'    top-5: own (0.131), . (0.050), , (0.021), that (0.018), father (0.015)
+Step  8  picked 'little'    top-5: little (0.028), head (0.024), hands (0.017), hat (0.017), eyes (0.016)
+Step  9  picked '.'    top-5: . (0.079), own (0.020), money (0.020), heart (0.017), eyes (0.013)
+Step 10  picked 'she'    top-5: she (0.485), " (0.184), her (0.062), but (0.037), i (0.026)
+Step 11  picked 'was'    top-5: is (0.206), would (0.133), has (0.116), was (0.066), had (0.052)
+Step 12  picked 'not'    top-5: not (0.068), a (0.054), so (0.039), her (0.031), but (0.022)
+Step 13  picked 'that'    top-5: to (0.117), in (0.054), a (0.054), her (0.034), for (0.023)
+Step 14  picked 'she'    top-5: she (0.661), her (0.259), he (0.012), i (0.007), the (0.007)
+Step 15  picked 'had'    top-5: had (0.289), was (0.101), would (0.073), has (0.068), is (0.036)
+Step 16  picked 'been'    top-5: been (0.183), not (0.032), come (0.025), a (0.024), told (0.018)
+Step 17  picked 'a'    top-5: in (0.056), a (0.042), at (0.035), of (0.015), to (0.015)
+Step 18  picked 'very'    top-5: few (0.054), very (0.028), little (0.017), man (0.015), woman (0.012)
+Step 19  picked 'good'    top-5: few (0.034), peculiar (0.022), good (0.021), interesting (0.014), strong (0.012)
+Step 20  picked '-'    top-5: - (0.218), deal (0.053), of (0.024), girl (0.016), for (0.012)
+Step 21  picked 'day'    top-5: day (0.290), night (0.089), bye (0.052), morrow (0.019), looking (0.010)
+Step 22  picked ','    top-5: , (0.449), . (0.352), and (0.029), in (0.020), to (0.017)
+Step 23  picked 'she'    top-5: and (0.372), but (0.159), she (0.065), her (0.043), so (0.021)
+Step 24  picked 'was'    top-5: was (0.125), had (0.116), would (0.072), is (0.033), has (0.029)
+Step 25  picked 'a'    top-5: not (0.075), a (0.057), so (0.032), her (0.025), in (0.020)
+Step 26  picked 'small'    top-5: few (0.054), little (0.041), very (0.034), good (0.019), man (0.017)
+Step 27  picked 'one'    top-5: , (0.096), one (0.046), - (0.040), man (0.020), most (0.014)
+Step 28  picked 'and'    top-5: , (0.282), . (0.149), of (0.132), and (0.068), who (0.032)
+Step 29  picked 'she'    top-5: her (0.080), the (0.029), she (0.029), was (0.025), a (0.022)
+Step 30  picked 'has'    top-5: had (0.154), was (0.152), would (0.050), to (0.025), has (0.017)
+Step 31  picked 'been'    top-5: been (0.315), not (0.054), a (0.037), had (0.026), already (0.026)
+Step 32  picked 'a'    top-5: a (0.062), in (0.053), at (0.033), the (0.027), an (0.024)
+Step 33  picked 'gentleman'    top-5: very (0.028), little (0.025), few (0.023), good (0.015), small (0.012)
+Step 34  picked 'in'    top-5: and (0.149), , (0.111), in (0.076), . (0.037), at (0.026)
+Step 35  picked 'her'    top-5: her (0.780), the (0.077), a (0.024), my (0.010), his (0.008)
+Step 36  picked 'room'    top-5: room (0.032), hand (0.030), mind (0.027), own (0.024), way (0.021)
+Step 37  picked '.'    top-5: . (0.343), , (0.305), and (0.167), of (0.016), when (0.014)
+Step 38  picked 'she'    top-5: she (0.449), " (0.224), her (0.062), but (0.027), i (0.027)
+Step 39  picked 'is'    top-5: was (0.236), had (0.221), has (0.069), is (0.060), would (0.042)
+Step 40  picked 'not'    top-5: a (0.169), not (0.155), so (0.029), the (0.024), , (0.020)
